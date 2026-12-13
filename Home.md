@@ -2,6 +2,10 @@
 
 BMF's Town 是 Minecraft Java 版 1.21.1 的 NeoForge 模组。玩家可以划定城镇、接纳镇民、安排住宅和工作。镇民会进食、作息、学习、与人交往，也会在闲逛时发现手记。
 
+<a href="https://raw.githubusercontent.com/wiki/BigMouthFlower/bmfstown/images/town/elm-creek-overview.png"><img src="https://raw.githubusercontent.com/wiki/BigMouthFlower/bmfstown/images/town/elm-creek-overview.png" width="760" alt="高处俯瞰山间城镇，浅色石铺广场上有镇民；沿街分布着木屋、农田和市集"></a>
+
+*榆溪镇的广场、街道与周围的住宅、店铺和公共设施*
+
 本百科对应 **v0.19.5**。历次变化见 [[更新日志]]。
 
 ## 入门
